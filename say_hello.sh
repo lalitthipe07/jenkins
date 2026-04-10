@@ -1,1 +1,1 @@
-echo "Hello from Git"
+echo "Hello from Git_updated"
